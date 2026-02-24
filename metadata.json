@@ -1,0 +1,5 @@
+{
+  "name": "Blustream Signal Harvester ",
+  "description": "A stable, operator-friendly signal verification tool for harvesting and verifying signals across multiple platforms.",
+  "requestFramePermissions": []
+}
